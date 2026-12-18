@@ -1,0 +1,5364 @@
+[
+  {
+    "post_id": "f-001",
+    "source": "forum",
+    "title": "Selling 2000 stock photos, cheap, dm",
+    "author": "byte_baba",
+    "date": "2026-12-05",
+    "text": "Selling 2000 stock photos, cheap, dm",
+    "url": "data/mock_forum/thread_01.html",
+    "original_text": "Selling 2000 stock photos, cheap, dm",
+    "normalized_text": "selling 2ooo stock photos, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-001",
+        "source": "forum",
+        "url": "data/mock_forum/thread_01.html",
+        "date": "2026-12-05",
+        "author": "byte_baba",
+        "title": "Selling 2000 stock photos, cheap, dm"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-002",
+    "source": "forum",
+    "title": "Selling 2000 stock photos, cheap, dm",
+    "author": "quietstorm",
+    "date": "2026-12-05",
+    "text": "Who sells good e-books? last seller was a scam",
+    "url": "data/mock_forum/thread_01.html",
+    "original_text": "Who sells good e-books? last seller was a scam",
+    "normalized_text": "who sells good e-books? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-002",
+        "source": "forum",
+        "url": "data/mock_forum/thread_01.html",
+        "date": "2026-12-05",
+        "author": "quietstorm",
+        "title": "Selling 2000 stock photos, cheap, dm"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-003",
+    "source": "forum",
+    "title": "Free music packs giveaway today, first come firs...",
+    "author": "vendor_91",
+    "date": "2026-11-03",
+    "text": "Free music packs giveaway today, first come first served",
+    "url": "data/mock_forum/thread_02.html",
+    "original_text": "Free music packs giveaway today, first come first served",
+    "normalized_text": "free music packs giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-003",
+        "source": "forum",
+        "url": "data/mock_forum/thread_02.html",
+        "date": "2026-11-03",
+        "author": "vendor_91",
+        "title": "Free music packs giveaway today, first come firs..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-004",
+    "source": "forum",
+    "title": "Free music packs giveaway today, first come firs...",
+    "author": "redline7",
+    "date": "2026-11-03",
+    "text": "mitrasec.test lookalike domain + SMS template ready: 'Your KYC expires today, update now'",
+    "url": "data/mock_forum/thread_02.html",
+    "original_text": "mitrasec.test lookalike domain + SMS template ready: 'Your KYC expires today, update now'",
+    "normalized_text": "mitrasec.test lookalike domain + sms template ready: 'your kyc expires today, update now'",
+    "duplicate_post_ids": [
+      "t-005"
+    ],
+    "provenance": [
+      {
+        "post_id": "f-004",
+        "source": "forum",
+        "url": "data/mock_forum/thread_02.html",
+        "date": "2026-11-03",
+        "author": "redline7",
+        "title": "Free music packs giveaway today, first come firs..."
+      },
+      {
+        "post_id": "t-005",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-11T16:10:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-005",
+    "source": "forum",
+    "title": "Looking for font packs, low budget, anyone?",
+    "author": "silentfox",
+    "date": "2026-11-17",
+    "text": "Looking for font packs, low budget, anyone?",
+    "url": "data/mock_forum/thread_03.html",
+    "original_text": "Looking for font packs, low budget, anyone?",
+    "normalized_text": "looking for font packs, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-005",
+        "source": "forum",
+        "url": "data/mock_forum/thread_03.html",
+        "date": "2026-11-17",
+        "author": "silentfox",
+        "title": "Looking for font packs, low budget, anyone?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-006",
+    "source": "forum",
+    "title": "Looking for font packs, low budget, anyone?",
+    "author": "cyberchai",
+    "date": "2026-11-17",
+    "text": "Who sells good proxies? last seller was a scam",
+    "url": "data/mock_forum/thread_03.html",
+    "original_text": "Who sells good proxies? last seller was a scam",
+    "normalized_text": "who sells good proxies? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-006",
+        "source": "forum",
+        "url": "data/mock_forum/thread_03.html",
+        "date": "2026-11-17",
+        "author": "cyberchai",
+        "title": "Looking for font packs, low budget, anyone?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-007",
+    "source": "forum",
+    "title": "Looking for font packs, low budget, anyone?",
+    "author": "byte_baba",
+    "date": "2026-11-17",
+    "text": "Selling phishing kit for ZyloPay netbanking, looks 98% same as real site",
+    "url": "data/mock_forum/thread_03.html",
+    "original_text": "Selling phishing kit for ZyloPay netbanking, looks 98% same as real site",
+    "normalized_text": "selling phishing kit for zylopay netbanking, looks 98% same as real site",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-007",
+        "source": "forum",
+        "url": "data/mock_forum/thread_03.html",
+        "date": "2026-11-17",
+        "author": "byte_baba",
+        "title": "Looking for font packs, low budget, anyone?"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-008",
+    "source": "forum",
+    "title": "Free VPN keys giveaway today, first come first s...",
+    "author": "ghost_pune",
+    "date": "2026-11-16",
+    "text": "Free VPN keys giveaway today, first come first served",
+    "url": "data/mock_forum/thread_04.html",
+    "original_text": "Free VPN keys giveaway today, first come first served",
+    "normalized_text": "free vpn keys giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-008",
+        "source": "forum",
+        "url": "data/mock_forum/thread_04.html",
+        "date": "2026-11-16",
+        "author": "ghost_pune",
+        "title": "Free VPN keys giveaway today, first come first s..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-009",
+    "source": "forum",
+    "title": "Free VPN keys giveaway today, first come first s...",
+    "author": "admin_bot",
+    "date": "2026-11-16",
+    "text": "Who sells good VPN keys? last seller was a scam",
+    "url": "data/mock_forum/thread_04.html",
+    "original_text": "Who sells good VPN keys? last seller was a scam",
+    "normalized_text": "who sells good vpn keys? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-009",
+        "source": "forum",
+        "url": "data/mock_forum/thread_04.html",
+        "date": "2026-11-16",
+        "author": "admin_bot",
+        "title": "Free VPN keys giveaway today, first come first s..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-010",
+    "source": "forum",
+    "title": "Lost my account, any recovery tips?",
+    "author": "leakhunter",
+    "date": "2026-11-28",
+    "text": "Lost my account, any recovery tips?",
+    "url": "data/mock_forum/thread_05.html",
+    "original_text": "Lost my account, any recovery tips?",
+    "normalized_text": "lost my account, any recovery tips?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-010",
+        "source": "forum",
+        "url": "data/mock_forum/thread_05.html",
+        "date": "2026-11-28",
+        "author": "leakhunter",
+        "title": "Lost my account, any recovery tips?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-011",
+    "source": "forum",
+    "title": "Lost my account, any recovery tips?",
+    "author": "quietstorm",
+    "date": "2026-11-28",
+    "text": "WTS: MITRA SECURITIES full database (Nov 2026). 51k records. Sample: s***@mitrasec.test",
+    "url": "data/mock_forum/thread_05.html",
+    "original_text": "WTS: MITRA SECURITIES full database (Nov 2026). 51k records. Sample: s***@mitrasec.test",
+    "normalized_text": "wts: mitra securities full database (nov 2o26). sik records. sample: s***@mitrasec.test",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-011",
+        "source": "forum",
+        "url": "data/mock_forum/thread_05.html",
+        "date": "2026-11-28",
+        "author": "quietstorm",
+        "title": "Lost my account, any recovery tips?"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test",
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test",
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-012",
+    "source": "forum",
+    "title": "Forum will be down for maintenance tonight",
+    "author": "nullroute",
+    "date": "2026-12-09",
+    "text": "Forum will be down for maintenance tonight",
+    "url": "data/mock_forum/thread_06.html",
+    "original_text": "Forum will be down for maintenance tonight",
+    "normalized_text": "forum will be down for maintenance tonight",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-012",
+        "source": "forum",
+        "url": "data/mock_forum/thread_06.html",
+        "date": "2026-12-09",
+        "author": "nullroute",
+        "title": "Forum will be down for maintenance tonight"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-013",
+    "source": "forum",
+    "title": "Forum will be down for maintenance tonight",
+    "author": "ghost_pune",
+    "date": "2026-12-09",
+    "text": "New Mitra Trade app mod apk, unlimited cashback, not on Play Store",
+    "url": "data/mock_forum/thread_06.html",
+    "original_text": "New Mitra Trade app mod apk, unlimited cashback, not on Play Store",
+    "normalized_text": "new mitra trade app mod apk, unlimited cashback, not on play store",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-013",
+        "source": "forum",
+        "url": "data/mock_forum/thread_06.html",
+        "date": "2026-12-09",
+        "author": "ghost_pune",
+        "title": "Forum will be down for maintenance tonight"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Trade app",
+      "Mitra Trade"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Trade app",
+          "Mitra Trade"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-014",
+    "source": "forum",
+    "title": "Forum will be down for maintenance tonight",
+    "author": "byte_baba",
+    "date": "2026-12-09",
+    "text": "Selling fresh DB of zylopay users, 47k rows, emails + phones. DM for sample",
+    "url": "data/mock_forum/thread_06.html",
+    "original_text": "Selling fresh DB of zylopay users, 47k rows, emails + phones. DM for sample",
+    "normalized_text": "selling fresh db of zylopay users, atk rows, emails + phones. dm for sample",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-014",
+        "source": "forum",
+        "url": "data/mock_forum/thread_06.html",
+        "date": "2026-12-09",
+        "author": "byte_baba",
+        "title": "Forum will be down for maintenance tonight"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-015",
+    "source": "forum",
+    "title": "Who has RDP into Mitra Sec office network? need...",
+    "author": "tinyowl",
+    "date": "2026-11-08",
+    "text": "Who has RDP into Mitra Sec office network? need for a job",
+    "url": "data/mock_forum/thread_07.html",
+    "original_text": "Who has RDP into Mitra Sec office network? need for a job",
+    "normalized_text": "who has rdp into mitra sec office network? need for a job",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-015",
+        "source": "forum",
+        "url": "data/mock_forum/thread_07.html",
+        "date": "2026-11-08",
+        "author": "tinyowl",
+        "title": "Who has RDP into Mitra Sec office network? need..."
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Short name with supporting context",
+    "match_confidence": "contextual",
+    "matching_indicators": [
+      "sec"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Short name with supporting context",
+        "confidence": "contextual",
+        "indicators": [
+          "sec"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-016",
+    "source": "forum",
+    "title": "Who has RDP into Mitra Sec office network? need...",
+    "author": "dark_seller22",
+    "date": "2026-11-08",
+    "text": "Fresh stealer logs, includes mitrasec.test VPN + webmail logins. 76 machines",
+    "url": "data/mock_forum/thread_07.html",
+    "original_text": "Fresh stealer logs, includes mitrasec.test VPN + webmail logins. 76 machines",
+    "normalized_text": "fresh stealer logs, includes mitrasec.test vpn + webmail logins. t6 machines",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-016",
+        "source": "forum",
+        "url": "data/mock_forum/thread_07.html",
+        "date": "2026-11-08",
+        "author": "dark_seller22",
+        "title": "Who has RDP into Mitra Sec office network? need..."
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-017",
+    "source": "forum",
+    "title": "ZyloPay Wallet update outside Play Store, instal...",
+    "author": "patchwork",
+    "date": "2026-12-06",
+    "text": "ZyloPay Wallet update outside Play Store, install now to avoid account block",
+    "url": "data/mock_forum/thread_08.html",
+    "original_text": "ZyloPay Wallet update outside Play Store, install now to avoid account block",
+    "normalized_text": "zylopay wallet update outside play store, install now to avoid account block",
+    "duplicate_post_ids": [
+      "f-038",
+      "t-070"
+    ],
+    "provenance": [
+      {
+        "post_id": "f-017",
+        "source": "forum",
+        "url": "data/mock_forum/thread_08.html",
+        "date": "2026-12-06",
+        "author": "patchwork",
+        "title": "ZyloPay Wallet update outside Play Store, instal..."
+      },
+      {
+        "post_id": "f-038",
+        "source": "forum",
+        "url": "data/mock_forum/thread_17.html",
+        "date": "2026-11-12",
+        "author": "x0r_king",
+        "title": "ZyloPay Wallet update outside Play Store, instal..."
+      },
+      {
+        "post_id": "t-070",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-08T23:10:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay",
+      "ZyloPay Wallet"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay",
+          "ZyloPay Wallet"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-018",
+    "source": "forum",
+    "title": "ZyloPay Wallet update outside Play Store, instal...",
+    "author": "admin_bot",
+    "date": "2026-12-06",
+    "text": "Looking for an insider at indravati bank, good money, DM",
+    "url": "data/mock_forum/thread_08.html",
+    "original_text": "Looking for an insider at indravati bank, good money, DM",
+    "normalized_text": "looking for an insider at indravati bank, good money, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-018",
+        "source": "forum",
+        "url": "data/mock_forum/thread_08.html",
+        "date": "2026-12-06",
+        "author": "admin_bot",
+        "title": "ZyloPay Wallet update outside Play Store, instal..."
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-019",
+    "source": "forum",
+    "title": "Pay later apps are a trap, avoid them",
+    "author": "redline7",
+    "date": "2026-11-01",
+    "text": "Pay later apps are a trap, avoid them",
+    "url": "data/mock_forum/thread_09.html",
+    "original_text": "Pay later apps are a trap, avoid them",
+    "normalized_text": "pay later apps are a trap, avoid them",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-019",
+        "source": "forum",
+        "url": "data/mock_forum/thread_09.html",
+        "date": "2026-11-01",
+        "author": "redline7",
+        "title": "Pay later apps are a trap, avoid them"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-020",
+    "source": "forum",
+    "title": "Pay later apps are a trap, avoid them",
+    "author": "n0mad",
+    "date": "2026-11-01",
+    "text": "This channel is moving to a new link soon",
+    "url": "data/mock_forum/thread_09.html",
+    "original_text": "This channel is moving to a new link soon",
+    "normalized_text": "this channel is moving to a new link soon",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-020",
+        "source": "forum",
+        "url": "data/mock_forum/thread_09.html",
+        "date": "2026-11-01",
+        "author": "n0mad",
+        "title": "Pay later apps are a trap, avoid them"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-021",
+    "source": "forum",
+    "title": "Pay later apps are a trap, avoid them",
+    "author": "ghost_pune",
+    "date": "2026-11-01",
+    "text": "Python script for scraping job sites, free download",
+    "url": "data/mock_forum/thread_09.html",
+    "original_text": "Python script for scraping job sites, free download",
+    "normalized_text": "python script for scraping job sites, free download",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-021",
+        "source": "forum",
+        "url": "data/mock_forum/thread_09.html",
+        "date": "2026-11-01",
+        "author": "ghost_pune",
+        "title": "Pay later apps are a trap, avoid them"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-022",
+    "source": "forum",
+    "title": "Dumped creds from indravati bank employee laptop...",
+    "author": "tinyowl",
+    "date": "2026-11-30",
+    "text": "Dumped creds from indravati bank employee laptops, 72 logins incl. admin panel",
+    "url": "data/mock_forum/thread_10.html",
+    "original_text": "Dumped creds from indravati bank employee laptops, 72 logins incl. admin panel",
+    "normalized_text": "dumped creds from indravati bank employee laptops, t2 logins incl. admin panel",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-022",
+        "source": "forum",
+        "url": "data/mock_forum/thread_10.html",
+        "date": "2026-11-30",
+        "author": "tinyowl",
+        "title": "Dumped creds from indravati bank employee laptop..."
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-023",
+    "source": "forum",
+    "title": "Dumped creds from indravati bank employee laptop...",
+    "author": "patchwork",
+    "date": "2026-11-30",
+    "text": "Who is going to the CTF event next month?",
+    "url": "data/mock_forum/thread_10.html",
+    "original_text": "Who is going to the CTF event next month?",
+    "normalized_text": "who is going to the ctf event next month?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-023",
+        "source": "forum",
+        "url": "data/mock_forum/thread_10.html",
+        "date": "2026-11-30",
+        "author": "patchwork",
+        "title": "Dumped creds from indravati bank employee laptop..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-024",
+    "source": "forum",
+    "title": "Join our study group for exams",
+    "author": "quietstorm",
+    "date": "2026-11-17",
+    "text": "Join our study group for exams",
+    "url": "data/mock_forum/thread_11.html",
+    "original_text": "Join our study group for exams",
+    "normalized_text": "join our study group for exams",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-024",
+        "source": "forum",
+        "url": "data/mock_forum/thread_11.html",
+        "date": "2026-11-17",
+        "author": "quietstorm",
+        "title": "Join our study group for exams"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-025",
+    "source": "forum",
+    "title": "Join our study group for exams",
+    "author": "quietstorm",
+    "date": "2026-11-17",
+    "text": "WTS: MITRA $ECURITIES full database (Nov 2026). 3k records. Sample: s***@mitrasec.test",
+    "url": "data/mock_forum/thread_11.html",
+    "original_text": "WTS: MITRA $ECURITIES full database (Nov 2026). 3k records. Sample: s***@mitrasec.test",
+    "normalized_text": "wts: mitra securities full database (nov 2o26). ek records. sample: s***@mitrasec.test",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-025",
+        "source": "forum",
+        "url": "data/mock_forum/thread_11.html",
+        "date": "2026-11-17",
+        "author": "quietstorm",
+        "title": "Join our study group for exams"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test",
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test",
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-026",
+    "source": "forum",
+    "title": "Selling 500 font packs, cheap, dm",
+    "author": "dark_seller22",
+    "date": "2026-11-07",
+    "text": "Selling 500 font packs, cheap, dm",
+    "url": "data/mock_forum/thread_12.html",
+    "original_text": "Selling 500 font packs, cheap, dm",
+    "normalized_text": "selling soo font packs, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-026",
+        "source": "forum",
+        "url": "data/mock_forum/thread_12.html",
+        "date": "2026-11-07",
+        "author": "dark_seller22",
+        "title": "Selling 500 font packs, cheap, dm"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-027",
+    "source": "forum",
+    "title": "Selling 500 font packs, cheap, dm",
+    "author": "vendor_91",
+    "date": "2026-11-07",
+    "text": "Cricket match stream link tonight",
+    "url": "data/mock_forum/thread_12.html",
+    "original_text": "Cricket match stream link tonight",
+    "normalized_text": "cricket match stream link tonight",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-027",
+        "source": "forum",
+        "url": "data/mock_forum/thread_12.html",
+        "date": "2026-11-07",
+        "author": "vendor_91",
+        "title": "Selling 500 font packs, cheap, dm"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-028",
+    "source": "forum",
+    "title": "Selling 500 font packs, cheap, dm",
+    "author": "patchwork",
+    "date": "2026-11-07",
+    "text": "New wallet for crypto, which one is safest?",
+    "url": "data/mock_forum/thread_12.html",
+    "original_text": "New wallet for crypto, which one is safest?",
+    "normalized_text": "new wallet for crypto, which one is safest?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-028",
+        "source": "forum",
+        "url": "data/mock_forum/thread_12.html",
+        "date": "2026-11-07",
+        "author": "patchwork",
+        "title": "Selling 500 font packs, cheap, dm"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-029",
+    "source": "forum",
+    "title": "Bhai mitra, gaming night tonight?",
+    "author": "byte_baba",
+    "date": "2026-12-07",
+    "text": "Bhai mitra, gaming night tonight?",
+    "url": "data/mock_forum/thread_13.html",
+    "original_text": "Bhai mitra, gaming night tonight?",
+    "normalized_text": "bhai mitra, gaming night tonight?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-029",
+        "source": "forum",
+        "url": "data/mock_forum/thread_13.html",
+        "date": "2026-12-07",
+        "author": "byte_baba",
+        "title": "Bhai mitra, gaming night tonight?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-030",
+    "source": "forum",
+    "title": "Bhai mitra, gaming night tonight?",
+    "author": "n0mad",
+    "date": "2026-12-07",
+    "text": "Free gaming accounts giveaway today, first come first served",
+    "url": "data/mock_forum/thread_13.html",
+    "original_text": "Free gaming accounts giveaway today, first come first served",
+    "normalized_text": "free gaming accounts giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-030",
+        "source": "forum",
+        "url": "data/mock_forum/thread_13.html",
+        "date": "2026-12-07",
+        "author": "n0mad",
+        "title": "Bhai mitra, gaming night tonight?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-031",
+    "source": "forum",
+    "title": "Is upi down for anyone else?",
+    "author": "dark_seller22",
+    "date": "26/11/2026",
+    "text": "Is upi down for anyone else?",
+    "url": "data/mock_forum/thread_14.html",
+    "original_text": "Is upi down for anyone else?",
+    "normalized_text": "is upi down for anyone else?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-031",
+        "source": "forum",
+        "url": "data/mock_forum/thread_14.html",
+        "date": "26/11/2026",
+        "author": "dark_seller22",
+        "title": "Is upi down for anyone else?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-032",
+    "source": "forum",
+    "title": "Is upi down for anyone else?",
+    "author": null,
+    "date": "26/11/2026",
+    "text": "Selling 500 resume templates, cheap, dm",
+    "url": "data/mock_forum/thread_14.html",
+    "original_text": "Selling 500 resume templates, cheap, dm",
+    "normalized_text": "selling soo resume templates, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-032",
+        "source": "forum",
+        "url": "data/mock_forum/thread_14.html",
+        "date": "26/11/2026",
+        "author": null,
+        "title": "Is upi down for anyone else?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-033",
+    "source": "forum",
+    "title": "Mirror of this channel: backup group",
+    "author": "tinyowl",
+    "date": "2026-12-09",
+    "text": "Mirror of this channel: backup group",
+    "url": "data/mock_forum/thread_15.html",
+    "original_text": "Mirror of this channel: backup group",
+    "normalized_text": "mirror of this channel: backup group",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-033",
+        "source": "forum",
+        "url": "data/mock_forum/thread_15.html",
+        "date": "2026-12-09",
+        "author": "tinyowl",
+        "title": "Mirror of this channel: backup group"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-034",
+    "source": "forum",
+    "title": "Mirror of this channel: backup group",
+    "author": "x0r_king",
+    "date": "2026-12-09",
+    "text": "Free VPN configs, updated daily",
+    "url": "data/mock_forum/thread_15.html",
+    "original_text": "Free VPN configs, updated daily",
+    "normalized_text": "free vpn configs, updated daily",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-034",
+        "source": "forum",
+        "url": "data/mock_forum/thread_15.html",
+        "date": "2026-12-09",
+        "author": "x0r_king",
+        "title": "Mirror of this channel: backup group"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-035",
+    "source": "forum",
+    "title": "Mirror of this channel: backup group",
+    "author": "x0r_king",
+    "date": "2026-12-09",
+    "text": "Free combo: 24 ZYLOPAY staff logins. Example: v***@zylopay.test : ********",
+    "url": "data/mock_forum/thread_15.html",
+    "original_text": "Free combo: 24 ZYLOPAY staff logins. Example: v***@zylopay.test : ********",
+    "normalized_text": "free combo: 2a zylopay staff logins. example: v***@zylopay.test : ********",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-035",
+        "source": "forum",
+        "url": "data/mock_forum/thread_15.html",
+        "date": "2026-12-09",
+        "author": "x0r_king",
+        "title": "Mirror of this channel: backup group"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "zylopay.test",
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "zylopay.test",
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-036",
+    "source": "forum",
+    "title": "Who sells good website templates? last seller wa...",
+    "author": "ghost_pune",
+    "date": "2026-11-16",
+    "text": "Who sells good website templates? last seller was a scam",
+    "url": "data/mock_forum/thread_16.html",
+    "original_text": "Who sells good website templates? last seller was a scam",
+    "normalized_text": "who sells good website templates? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-036",
+        "source": "forum",
+        "url": "data/mock_forum/thread_16.html",
+        "date": "2026-11-16",
+        "author": "ghost_pune",
+        "title": "Who sells good website templates? last seller wa..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-037",
+    "source": "forum",
+    "title": "Who sells good website templates? last seller wa...",
+    "author": "vendor_91",
+    "date": "2026-11-16",
+    "text": "Streaming accounts lifetime, 99 rs only",
+    "url": "data/mock_forum/thread_16.html",
+    "original_text": "Streaming accounts lifetime, 99 rs only",
+    "normalized_text": "streaming accounts lifetime, 99 rs only",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-037",
+        "source": "forum",
+        "url": "data/mock_forum/thread_16.html",
+        "date": "2026-11-16",
+        "author": "vendor_91",
+        "title": "Who sells good website templates? last seller wa..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-039",
+    "source": "forum",
+    "title": "ZyloPay Wallet update outside Play Store, instal...",
+    "author": "dark_seller22",
+    "date": "2026-11-12",
+    "text": "Looking for e-books, low budget, anyone?",
+    "url": "data/mock_forum/thread_17.html",
+    "original_text": "Looking for e-books, low budget, anyone?",
+    "normalized_text": "looking for e-books, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-039",
+        "source": "forum",
+        "url": "data/mock_forum/thread_17.html",
+        "date": "2026-11-12",
+        "author": "dark_seller22",
+        "title": "ZyloPay Wallet update outside Play Store, instal..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-040",
+    "source": "forum",
+    "title": "Free e-books giveaway today, first come first se...",
+    "author": "x0r_king",
+    "date": "2026-12-02",
+    "text": "Free e-books giveaway today, first come first served",
+    "url": "data/mock_forum/thread_18.html",
+    "original_text": "Free e-books giveaway today, first come first served",
+    "normalized_text": "free e-books giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-040",
+        "source": "forum",
+        "url": "data/mock_forum/thread_18.html",
+        "date": "2026-12-02",
+        "author": "x0r_king",
+        "title": "Free e-books giveaway today, first come first se..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-041",
+    "source": "forum",
+    "title": "Free e-books giveaway today, first come first se...",
+    "author": "redline7",
+    "date": "2026-12-02",
+    "text": "Selling 1000 gaming accounts, cheap, dm",
+    "url": "data/mock_forum/thread_18.html",
+    "original_text": "Selling 1000 gaming accounts, cheap, dm",
+    "normalized_text": "selling iooo gaming accounts, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-041",
+        "source": "forum",
+        "url": "data/mock_forum/thread_18.html",
+        "date": "2026-12-02",
+        "author": "redline7",
+        "title": "Free e-books giveaway today, first come first se..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-042",
+    "source": "forum",
+    "title": "Free e-books giveaway today, first come first se...",
+    "author": "admin_bot",
+    "date": "2026-12-02",
+    "text": "scam alert, this guy took money and ran",
+    "url": "data/mock_forum/thread_18.html",
+    "original_text": "scam alert, this guy took money and ran",
+    "normalized_text": "scam alert, this guy took money and ran",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-042",
+        "source": "forum",
+        "url": "data/mock_forum/thread_18.html",
+        "date": "2026-12-02",
+        "author": "admin_bot",
+        "title": "Free e-books giveaway today, first come first se..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-043",
+    "source": "forum",
+    "title": "Sharing my notes on regex, hope it helps",
+    "author": "byte_baba",
+    "date": "2026-12-08",
+    "text": "Sharing my notes on regex, hope it helps",
+    "url": "data/mock_forum/thread_19.html",
+    "original_text": "Sharing my notes on regex, hope it helps",
+    "normalized_text": "sharing my notes on regex, hope it helps",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-043",
+        "source": "forum",
+        "url": "data/mock_forum/thread_19.html",
+        "date": "2026-12-08",
+        "author": "byte_baba",
+        "title": "Sharing my notes on regex, hope it helps"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-044",
+    "source": "forum",
+    "title": "Sharing my notes on regex, hope it helps",
+    "author": "ghost_pune",
+    "date": "2026-12-08",
+    "text": "Looking for website templates, low budget, anyone?",
+    "url": "data/mock_forum/thread_19.html",
+    "original_text": "Looking for website templates, low budget, anyone?",
+    "normalized_text": "looking for website templates, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-044",
+        "source": "forum",
+        "url": "data/mock_forum/thread_19.html",
+        "date": "2026-12-08",
+        "author": "ghost_pune",
+        "title": "Sharing my notes on regex, hope it helps"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-045",
+    "source": "forum",
+    "title": "mitra trade-off between price and quality, what...",
+    "author": "admin_bot",
+    "date": "2026-11-14",
+    "text": "mitra trade-off between price and quality, what do you think?",
+    "url": "data/mock_forum/thread_20.html",
+    "original_text": "mitra trade-off between price and quality, what do you think?",
+    "normalized_text": "mitra trade-off between price and quality, what do you think?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-045",
+        "source": "forum",
+        "url": "data/mock_forum/thread_20.html",
+        "date": "2026-11-14",
+        "author": "admin_bot",
+        "title": "mitra trade-off between price and quality, what..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-046",
+    "source": "forum",
+    "title": "mitra trade-off between price and quality, what...",
+    "author": "patchwork",
+    "date": "2026-11-14",
+    "text": "Carding is dead in 2026, don't waste money",
+    "url": "data/mock_forum/thread_20.html",
+    "original_text": "Carding is dead in 2026, don't waste money",
+    "normalized_text": "carding is dead in 2o26, don't waste money",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-046",
+        "source": "forum",
+        "url": "data/mock_forum/thread_20.html",
+        "date": "2026-11-14",
+        "author": "patchwork",
+        "title": "mitra trade-off between price and quality, what..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-047",
+    "source": "forum",
+    "title": "Looking for stock photos, low budget, anyone?",
+    "author": "dark_seller22",
+    "date": "2026-11-27",
+    "text": "Looking for stock photos, low budget, anyone?",
+    "url": "data/mock_forum/thread_21.html",
+    "original_text": "Looking for stock photos, low budget, anyone?",
+    "normalized_text": "looking for stock photos, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-047",
+        "source": "forum",
+        "url": "data/mock_forum/thread_21.html",
+        "date": "2026-11-27",
+        "author": "dark_seller22",
+        "title": "Looking for stock photos, low budget, anyone?"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-048",
+    "source": "forum",
+    "title": "Looking for stock photos, low budget, anyone?",
+    "author": "quietstorm",
+    "date": "2026-11-27",
+    "text": "Logs pack: 67 accounts @mitrasec.test with saved passwords",
+    "url": "data/mock_forum/thread_21.html",
+    "original_text": "Logs pack: 67 accounts @mitrasec.test with saved passwords",
+    "normalized_text": "logs pack: 6t accounts @mitrasec.test with saved passwords",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-048",
+        "source": "forum",
+        "url": "data/mock_forum/thread_21.html",
+        "date": "2026-11-27",
+        "author": "quietstorm",
+        "title": "Looking for stock photos, low budget, anyone?"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-049",
+    "source": "forum",
+    "title": "Looking for stock photos, low budget, anyone?",
+    "author": "leakhunter",
+    "date": "2026-11-27",
+    "text": "zyl0pay customer dump for sale. Name, phone, PAN, address. Price 0.05 BTC, escrow ok",
+    "url": "data/mock_forum/thread_21.html",
+    "original_text": "zyl0pay customer dump for sale. Name, phone, PAN, address. Price 0.05 BTC, escrow ok",
+    "normalized_text": "zylopay customer dump for sale. name, phone, pan, address. price o.os btc, escrow ok",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-049",
+        "source": "forum",
+        "url": "data/mock_forum/thread_21.html",
+        "date": "2026-11-27",
+        "author": "leakhunter",
+        "title": "Looking for stock photos, low budget, anyone?"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-050",
+    "source": "forum",
+    "title": "mitra mitra song remix is fire",
+    "author": "patchwork",
+    "date": "2026-11-11",
+    "text": "mitra mitra song remix is fire",
+    "url": "data/mock_forum/thread_22.html",
+    "original_text": "mitra mitra song remix is fire",
+    "normalized_text": "mitra mitra song remix is fire",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-050",
+        "source": "forum",
+        "url": "data/mock_forum/thread_22.html",
+        "date": "2026-11-11",
+        "author": "patchwork",
+        "title": "mitra mitra song remix is fire"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-051",
+    "source": "forum",
+    "title": "mitra mitra song remix is fire",
+    "author": "x0r_king",
+    "date": "2026-11-11",
+    "text": "Read the rules before posting",
+    "url": "data/mock_forum/thread_22.html",
+    "original_text": "Read the rules before posting",
+    "normalized_text": "read the rules before posting",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-051",
+        "source": "forum",
+        "url": "data/mock_forum/thread_22.html",
+        "date": "2026-11-11",
+        "author": "x0r_king",
+        "title": "mitra mitra song remix is fire"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-052",
+    "source": "forum",
+    "title": "WTS: Indravati Bank full database (Nov 2026). 20...",
+    "author": "nullroute",
+    "date": "2026-12-06",
+    "text": "WTS: Indravati Bank full database (Nov 2026). 20k records. Sample: m***@indravatibank.test",
+    "url": "data/mock_forum/thread_23.html",
+    "original_text": "WTS: Indravati Bank full database (Nov 2026). 20k records. Sample: m***@indravatibank.test",
+    "normalized_text": "wts: indravati bank full database (nov 2o26). 2ok records. sample: m***@indravatibank.test",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-052",
+        "source": "forum",
+        "url": "data/mock_forum/thread_23.html",
+        "date": "2026-12-06",
+        "author": "nullroute",
+        "title": "WTS: Indravati Bank full database (Nov 2026). 20..."
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "indravatibank.test",
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "indravatibank.test",
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-053",
+    "source": "forum",
+    "title": "WTS: Indravati Bank full database (Nov 2026). 20...",
+    "author": "cyberchai",
+    "date": "2026-12-06",
+    "text": "Selling generic email lists, 10k, marketing use",
+    "url": "data/mock_forum/thread_23.html",
+    "original_text": "Selling generic email lists, 10k, marketing use",
+    "normalized_text": "selling generic email lists, iok, marketing use",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-053",
+        "source": "forum",
+        "url": "data/mock_forum/thread_23.html",
+        "date": "2026-12-06",
+        "author": "cyberchai",
+        "title": "WTS: Indravati Bank full database (Nov 2026). 20..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-054",
+    "source": "forum",
+    "title": "mitra plz send the DSA notes again",
+    "author": "dark_seller22",
+    "date": "2026-11-03",
+    "text": "mitra plz send the DSA notes again",
+    "url": "data/mock_forum/thread_24.html",
+    "original_text": "mitra plz send the DSA notes again",
+    "normalized_text": "mitra plz send the dsa notes again",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-054",
+        "source": "forum",
+        "url": "data/mock_forum/thread_24.html",
+        "date": "2026-11-03",
+        "author": "dark_seller22",
+        "title": "mitra plz send the DSA notes again"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-055",
+    "source": "forum",
+    "title": "mitra plz send the DSA notes again",
+    "author": "n0mad",
+    "date": "2026-11-03",
+    "text": "Daily motivation: keep learning",
+    "url": "data/mock_forum/thread_24.html",
+    "original_text": "Daily motivation: keep learning",
+    "normalized_text": "daily motivation: keep learning",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-055",
+        "source": "forum",
+        "url": "data/mock_forum/thread_24.html",
+        "date": "2026-11-03",
+        "author": "n0mad",
+        "title": "mitra plz send the DSA notes again"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-056",
+    "source": "forum",
+    "title": "mitra plz send the DSA notes again",
+    "author": "vendor_91",
+    "date": "2026-11-03",
+    "text": "Who sells good resume templates? last seller was a scam",
+    "url": "data/mock_forum/thread_24.html",
+    "original_text": "Who sells good resume templates? last seller was a scam",
+    "normalized_text": "who sells good resume templates? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-056",
+        "source": "forum",
+        "url": "data/mock_forum/thread_24.html",
+        "date": "2026-11-03",
+        "author": "vendor_91",
+        "title": "mitra plz send the DSA notes again"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "f-057",
+    "source": "forum",
+    "title": "Who has RDP into ZYLOPAY office network? need fo...",
+    "author": "nullroute",
+    "date": "2026-11-03",
+    "text": "Who has RDP into ZYLOPAY office network? need for a job",
+    "url": "data/mock_forum/thread_25.html",
+    "original_text": "Who has RDP into ZYLOPAY office network? need for a job",
+    "normalized_text": "who has rdp into zylopay office network? need for a job",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-057",
+        "source": "forum",
+        "url": "data/mock_forum/thread_25.html",
+        "date": "2026-11-03",
+        "author": "nullroute",
+        "title": "Who has RDP into ZYLOPAY office network? need fo..."
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "f-058",
+    "source": "forum",
+    "title": "Who has RDP into ZYLOPAY office network? need fo...",
+    "author": "cyberchai",
+    "date": "2026-11-03",
+    "text": "Indravati coaching classes admission open",
+    "url": "data/mock_forum/thread_25.html",
+    "original_text": "Indravati coaching classes admission open",
+    "normalized_text": "indravati coaching classes admission open",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "f-058",
+        "source": "forum",
+        "url": "data/mock_forum/thread_25.html",
+        "date": "2026-11-03",
+        "author": "cyberchai",
+        "title": "Who has RDP into ZYLOPAY office network? need fo..."
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-051",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-01T12:56:00",
+    "text": "Trading app suggestions for beginners?",
+    "url": null,
+    "original_text": "Trading app suggestions for beginners?",
+    "normalized_text": "trading app suggestions for beginners?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-051",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-01T12:56:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-072",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-01T15:38:00",
+    "text": "Who sells good font packs? last seller was a scam",
+    "url": null,
+    "original_text": "Who sells good font packs? last seller was a scam",
+    "normalized_text": "who sells good font packs? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-072",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-01T15:38:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-079",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-01T20:26:00",
+    "text": "pm sent",
+    "url": null,
+    "original_text": "pm sent",
+    "normalized_text": "pm sent",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-079",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-01T20:26:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-038",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-04T04:32:00",
+    "text": "Selling old routers, working condition",
+    "url": null,
+    "original_text": "Selling old routers, working condition",
+    "normalized_text": "selling old routers, working condition",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-038",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-04T04:32:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-035",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-04T08:39:00",
+    "text": "Leaked m1tra-sec user export, csv, 49k lines. First 3 buyers get discount",
+    "url": null,
+    "original_text": "Leaked m1tra-sec user export, csv, 49k lines. First 3 buyers get discount",
+    "normalized_text": "leaked mitra-sec user export, csv, a9k lines. first e buyers get discount",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-035",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-04T08:39:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Short name with supporting context",
+    "match_confidence": "contextual",
+    "matching_indicators": [
+      "sec"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Short name with supporting context",
+        "confidence": "contextual",
+        "indicators": [
+          "sec"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-101",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-05T09:23:00",
+    "text": "Escrow service available, 5% fee",
+    "url": null,
+    "original_text": "Escrow service available, 5% fee",
+    "normalized_text": "escrow service available, s% fee",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-101",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-05T09:23:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-058",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-05T23:31:00",
+    "text": "Mitra Mandal ganpati photos uploaded",
+    "url": null,
+    "original_text": "Mitra Mandal ganpati photos uploaded",
+    "normalized_text": "mitra mandal ganpati photos uploaded",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-058",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-05T23:31:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-057",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-06T09:43:00",
+    "text": "Looking for VPN keys, low budget, anyone?",
+    "url": null,
+    "original_text": "Looking for VPN keys, low budget, anyone?",
+    "normalized_text": "looking for vpn keys, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-057",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-06T09:43:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-048",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-06T12:07:00",
+    "text": "Zylophone cover songs channel, join for fun",
+    "url": null,
+    "original_text": "Zylophone cover songs channel, join for fun",
+    "normalized_text": "zylophone cover songs channel, join for fun",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-048",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-06T12:07:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-003",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-06T16:02:00",
+    "text": "Free combo: 74 m1tra-sec staff logins. Example: s***@mitrasec.test : ********",
+    "url": null,
+    "original_text": "Free combo: 74 m1tra-sec staff logins. Example: s***@mitrasec.test : ********",
+    "normalized_text": "free combo: ta mitra-sec staff logins. example: s***@mitrasec.test : ********",
+    "duplicate_post_ids": [
+      "t-122"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-003",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-06T16:02:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-122",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-06T21:02:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-053",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-07T15:55:00",
+    "text": "Anyone have access to Indravati Bank internal panel? paying well",
+    "url": null,
+    "original_text": "Anyone have access to Indravati Bank internal panel? paying well",
+    "normalized_text": "anyone have access to indravati bank internal panel? paying well",
+    "duplicate_post_ids": [
+      "t-112",
+      "t-060"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-053",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-07T15:55:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-112",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-07T19:55:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-060",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-12T22:40:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-045",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-07T16:13:00",
+    "text": "Selling 50 music packs, cheap, dm",
+    "url": null,
+    "original_text": "Selling 50 music packs, cheap, dm",
+    "normalized_text": "selling so music packs, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-045",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-07T16:13:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-050",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-07T22:15:00",
+    "text": "Bought a zylophone for my nephew lol",
+    "url": null,
+    "original_text": "Bought a zylophone for my nephew lol",
+    "normalized_text": "bought a zylophone for my nephew lol",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-050",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-07T22:15:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-056",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-08T02:50:00",
+    "text": "Free stock photos giveaway today, first come first served",
+    "url": null,
+    "original_text": "Free stock photos giveaway today, first come first served",
+    "normalized_text": "free stock photos giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-056",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-08T02:50:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-014",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-08T21:56:00",
+    "text": "Exam answer sheets fake, don't pay anyone",
+    "url": null,
+    "original_text": "Exam answer sheets fake, don't pay anyone",
+    "normalized_text": "exam answer sheets fake, don't pay anyone",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-014",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-08T21:56:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-049",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-08T23:38:00",
+    "text": "Download Indravati Mobile v9 apk here, fastest KYC update. Link in channel bio",
+    "url": null,
+    "original_text": "Download Indravati Mobile v9 apk here, fastest KYC update. Link in channel bio",
+    "normalized_text": "download indravati mobile v9 apk here, fastest kyc update. link in channel bio",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-049",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-08T23:38:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Mobile"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Mobile"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-088",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-09T07:04:00",
+    "text": "Going to Indravati national park next week, any tips?",
+    "url": null,
+    "original_text": "Going to Indravati national park next week, any tips?",
+    "normalized_text": "going to indravati national park next week, any tips?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-088",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-09T07:04:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-087",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-09T12:55:00",
+    "text": "Anyone know a good OSINT course?",
+    "url": null,
+    "original_text": "Anyone know a good OSINT course?",
+    "normalized_text": "anyone know a good osint course?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-087",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-09T12:55:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-090",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-09T23:53:00",
+    "text": "Looking for a team for hackathon",
+    "url": null,
+    "original_text": "Looking for a team for hackathon",
+    "normalized_text": "looking for a team for hackathon",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-090",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-09T23:53:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-008",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-10T03:55:00",
+    "text": "Mitra Trade update outside Play Store, install now to avoid account block",
+    "url": null,
+    "original_text": "Mitra Trade update outside Play Store, install now to avoid account block",
+    "normalized_text": "mitra trade update outside play store, install now to avoid account block",
+    "duplicate_post_ids": [
+      "t-121"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-008",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-10T03:55:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-121",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-11T09:55:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Trade"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Trade"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-096",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-10T09:18:00",
+    "text": "Thanks mitra, the course link worked",
+    "url": null,
+    "original_text": "Thanks mitra, the course link worked",
+    "normalized_text": "thanks mitra, the course link worked",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-096",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-10T09:18:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-106",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-10T15:35:00",
+    "text": "zylopay.test lookalike domain + SMS template ready: 'Your KYC expires today, update now'",
+    "url": null,
+    "original_text": "zylopay.test lookalike domain + SMS template ready: 'Your KYC expires today, update now'",
+    "normalized_text": "zylopay.test lookalike domain + sms template ready: 'your kyc expires today, update now'",
+    "duplicate_post_ids": [
+      "t-115"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-106",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-10T15:35:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-115",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-10T17:35:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "zylopay.test",
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "zylopay.test",
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-022",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-10T21:40:00",
+    "text": "Selling 500 e-books, cheap, dm",
+    "url": null,
+    "original_text": "Selling 500 e-books, cheap, dm",
+    "normalized_text": "selling soo e-books, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-022",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-10T21:40:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-052",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-10T23:40:00",
+    "text": "WTS: mitra securities full database (Nov 2026). 11k records. Sample: o***@mitrasec.test",
+    "url": null,
+    "original_text": "WTS: mitra securities full database (Nov 2026). 11k records. Sample: o***@mitrasec.test",
+    "normalized_text": "wts: mitra securities full database (nov 2o26). iik records. sample: o***@mitrasec.test",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-052",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-10T23:40:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "mitrasec.test",
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "mitrasec.test",
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-036",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-11T22:42:00",
+    "text": "My mitra said the new phone update is buggy",
+    "url": null,
+    "original_text": "My mitra said the new phone update is buggy",
+    "normalized_text": "my mitra said the new phone update is buggy",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-036",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-11T22:42:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-084",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-12T10:45:00",
+    "text": "Fresh ZyloPay page with telegram bot for logs, hosting included",
+    "url": null,
+    "original_text": "Fresh ZyloPay page with telegram bot for logs, hosting included",
+    "normalized_text": "fresh zylopay page with telegram bot for logs, hosting included",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-084",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-12T10:45:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-067",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-13T01:26:00",
+    "text": "Phone repair shop recommendations in Pune?",
+    "url": null,
+    "original_text": "Phone repair shop recommendations in Pune?",
+    "normalized_text": "phone repair shop recommendations in pune?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-067",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-13T01:26:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-017",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-13T07:29:00",
+    "text": "Selling 50 stock photos, cheap, dm",
+    "url": null,
+    "original_text": "Selling 50 stock photos, cheap, dm",
+    "normalized_text": "selling so stock photos, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-017",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-13T07:29:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-092",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-13T10:26:00",
+    "text": "Anyone have access to MITRA SECURITIES internal panel? paying well",
+    "url": null,
+    "original_text": "Anyone have access to MITRA SECURITIES internal panel? paying well",
+    "normalized_text": "anyone have access to mitra securities internal panel? paying well",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-092",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-13T10:26:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-108",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-13T15:48:00",
+    "text": "Looking for resume templates, low budget, anyone?",
+    "url": null,
+    "original_text": "Looking for resume templates, low budget, anyone?",
+    "normalized_text": "looking for resume templates, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-108",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-13T15:48:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-097",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-13T17:47:00",
+    "text": "Anyone have access to Z y l o P a y internal panel? paying well",
+    "url": null,
+    "original_text": "Anyone have access to Z y l o P a y internal panel? paying well",
+    "normalized_text": "anyone have access to z y l o p a y internal panel? paying well",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-097",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-13T17:47:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-083",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-14T15:03:00",
+    "text": "Free website templates giveaway today, first come first served",
+    "url": null,
+    "original_text": "Free website templates giveaway today, first come first served",
+    "normalized_text": "free website templates giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-083",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-14T15:03:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-042",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-15T09:26:00",
+    "text": "Indravati Mobile update outside Play Store, install now to avoid account block",
+    "url": null,
+    "original_text": "Indravati Mobile update outside Play Store, install now to avoid account block",
+    "normalized_text": "indravati mobile update outside play store, install now to avoid account block",
+    "duplicate_post_ids": [
+      "t-082"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-042",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-15T09:26:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-082",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-17T21:19:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Mobile"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Mobile"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-066",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-16T08:52:00",
+    "text": "Selling 2000 website templates, cheap, dm",
+    "url": null,
+    "original_text": "Selling 2000 website templates, cheap, dm",
+    "normalized_text": "selling 2ooo website templates, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-066",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-16T08:52:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-001",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-17T00:52:00",
+    "text": "Leaked Zyl0P4y user export, csv, 68k lines. First 3 buyers get discount",
+    "url": null,
+    "original_text": "Leaked Zyl0P4y user export, csv, 68k lines. First 3 buyers get discount",
+    "normalized_text": "leaked zylopay user export, csv, 68k lines. first e buyers get discount",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-001",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-17T00:52:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-018",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-17T06:30:00",
+    "text": "Fresh stealer logs, includes indravatibank.test VPN + webmail logins. 38 machines",
+    "url": null,
+    "original_text": "Fresh stealer logs, includes indravatibank.test VPN + webmail logins. 38 machines",
+    "normalized_text": "fresh stealer logs, includes indravatibank.test vpn + webmail logins. e8 machines",
+    "duplicate_post_ids": [
+      "t-117"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-018",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-17T06:30:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-117",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-18T03:30:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "indravatibank.test",
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "indravatibank.test",
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-021",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-17T09:28:00",
+    "text": "Selling followers for social media, fast delivery",
+    "url": null,
+    "original_text": "Selling followers for social media, fast delivery",
+    "normalized_text": "selling followers for social media, fast delivery",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-021",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-17T09:28:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-103",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-17T11:19:00",
+    "text": "Selling 500 proxies, cheap, dm",
+    "url": null,
+    "original_text": "Selling 500 proxies, cheap, dm",
+    "normalized_text": "selling soo proxies, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-103",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-17T11:19:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-063",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-17T22:50:00",
+    "text": "Selling 2000 gaming accounts, cheap, dm",
+    "url": null,
+    "original_text": "Selling 2000 gaming accounts, cheap, dm",
+    "normalized_text": "selling 2ooo gaming accounts, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-063",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-17T22:50:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-102",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-19T02:14:00",
+    "text": "Any good books on network security?",
+    "url": null,
+    "original_text": "Any good books on network security?",
+    "normalized_text": "any good books on network security?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-102",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-19T02:14:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-093",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-19T05:59:00",
+    "text": "bump",
+    "url": null,
+    "original_text": "bump",
+    "normalized_text": "bump",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-093",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-19T05:59:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-099",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-19T09:56:00",
+    "text": "vouch, got my order",
+    "url": null,
+    "original_text": "vouch, got my order",
+    "normalized_text": "vouch, got my order",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-099",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-19T09:56:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-027",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-19T19:52:00",
+    "text": "Logs pack: 34 accounts @zylopay.test with saved passwords",
+    "url": null,
+    "original_text": "Logs pack: 34 accounts @zylopay.test with saved passwords",
+    "normalized_text": "logs pack: ea accounts @zylopay.test with saved passwords",
+    "duplicate_post_ids": [
+      "t-113"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-027",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-19T19:52:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-113",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-20T12:52:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "zylopay.test",
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "zylopay.test",
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-069",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-19T22:47:00",
+    "text": "Download Mitra Trade app v9 apk here, fastest KYC update. Link in channel bio",
+    "url": null,
+    "original_text": "Download Mitra Trade app v9 apk here, fastest KYC update. Link in channel bio",
+    "normalized_text": "download mitra trade app v9 apk here, fastest kyc update. link in channel bio",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-069",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-19T22:47:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Trade app",
+      "Mitra Trade"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Trade app",
+          "Mitra Trade"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-091",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-19T22:59:00",
+    "text": "indravatibank.test lookalike domain + SMS template ready: 'Your KYC expires today, update now'",
+    "url": null,
+    "original_text": "indravatibank.test lookalike domain + SMS template ready: 'Your KYC expires today, update now'",
+    "normalized_text": "indravatibank.test lookalike domain + sms template ready: 'your kyc expires today, update now'",
+    "duplicate_post_ids": [
+      "t-030"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-091",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-19T22:59:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-030",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-21T14:51:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "indravatibank.test",
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "indravatibank.test",
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-040",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-20T06:53:00",
+    "text": "Need help fixing python error, pm me",
+    "url": null,
+    "original_text": "Need help fixing python error, pm me",
+    "normalized_text": "need help fixing python error, pm me",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-040",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-20T06:53:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-029",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-20T07:48:00",
+    "text": "Free course bundles giveaway today, first come first served",
+    "url": null,
+    "original_text": "Free course bundles giveaway today, first come first served",
+    "normalized_text": "free course bundles giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-029",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-20T07:48:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-071",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-20T17:19:00",
+    "text": "Heard mitra securities had a breach last week, anyone got details?",
+    "url": null,
+    "original_text": "Heard mitra securities had a breach last week, anyone got details?",
+    "normalized_text": "heard mitra securities had a breach last week, anyone got details?",
+    "duplicate_post_ids": [
+      "t-120"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-071",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-20T17:19:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-120",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-21T14:19:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-016",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-21T08:34:00",
+    "text": "Securities exam tips anyone? mitra, help",
+    "url": null,
+    "original_text": "Securities exam tips anyone? mitra, help",
+    "normalized_text": "securities exam tips anyone? mitra, help",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-016",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-21T08:34:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Short name with supporting context",
+    "match_confidence": "contextual",
+    "matching_indicators": [
+      "securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Short name with supporting context",
+        "confidence": "contextual",
+        "indicators": [
+          "securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-065",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-21T22:54:00",
+    "text": "Selling fresh DB of INDRAVATI B4NK users, 35k rows, emails + phones. DM for sample",
+    "url": null,
+    "original_text": "Selling fresh DB of INDRAVATI B4NK users, 35k rows, emails + phones. DM for sample",
+    "normalized_text": "selling fresh db of indravati bank users, esk rows, emails + phones. dm for sample",
+    "duplicate_post_ids": [
+      "t-116"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-065",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-21T22:54:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-116",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-23T04:54:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-073",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-22T08:58:00",
+    "text": "Fresh stealer logs, includes zylopay.test VPN + webmail logins. 72 machines",
+    "url": null,
+    "original_text": "Fresh stealer logs, includes zylopay.test VPN + webmail logins. 72 machines",
+    "normalized_text": "fresh stealer logs, includes zylopay.test vpn + webmail logins. t2 machines",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-073",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-22T08:58:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "zylopay.test",
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "zylopay.test",
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-054",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-23T04:11:00",
+    "text": "How to learn linux fast?",
+    "url": null,
+    "original_text": "How to learn linux fast?",
+    "normalized_text": "how to learn linux fast?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-054",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-23T04:11:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-062",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-11-23T14:00:00",
+    "text": "Hiring: video editor for youtube channel",
+    "url": null,
+    "original_text": "Hiring: video editor for youtube channel",
+    "normalized_text": "hiring: video editor for youtube channel",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-062",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-23T14:00:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-055",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-23T16:09:00",
+    "text": "Free proxies giveaway today, first come first served",
+    "url": null,
+    "original_text": "Free proxies giveaway today, first come first served",
+    "normalized_text": "free proxies giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-055",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-23T16:09:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-002",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-23T16:34:00",
+    "text": "Anyone tried the new AI tools for coding?",
+    "url": null,
+    "original_text": "Anyone tried the new AI tools for coding?",
+    "normalized_text": "anyone tried the new ai tools for coding?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-002",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-23T16:34:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-041",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-23T20:48:00",
+    "text": "Looking for music packs, low budget, anyone?",
+    "url": null,
+    "original_text": "Looking for music packs, low budget, anyone?",
+    "normalized_text": "looking for music packs, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-041",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-23T20:48:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-059",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-24T08:06:00",
+    "text": "Discount on online courses, 80% off",
+    "url": null,
+    "original_text": "Discount on online courses, 80% off",
+    "normalized_text": "discount on online courses, 8o% off",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-059",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-24T08:06:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-064",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-24T11:26:00",
+    "text": "Selling phishing kit for 1ndr4v4t1 bank netbanking, looks 98% same as real site",
+    "url": null,
+    "original_text": "Selling phishing kit for 1ndr4v4t1 bank netbanking, looks 98% same as real site",
+    "normalized_text": "selling phishing kit for indravati bank netbanking, looks 98% same as real site",
+    "duplicate_post_ids": [
+      "t-119"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-064",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-24T11:26:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-119",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-25T13:26:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-011",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-25T11:44:00",
+    "text": "New member here, hello everyone",
+    "url": null,
+    "original_text": "New member here, hello everyone",
+    "normalized_text": "new member here, hello everyone",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-011",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-25T11:44:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-031",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-25T13:38:00",
+    "text": "Fresh stealer logs, includes zylopay.test VPN + webmail logins. 36 machines",
+    "url": null,
+    "original_text": "Fresh stealer logs, includes zylopay.test VPN + webmail logins. 36 machines",
+    "normalized_text": "fresh stealer logs, includes zylopay.test vpn + webmail logins. e6 machines",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-031",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-25T13:38:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "zylopay.test",
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "zylopay.test",
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-107",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-25T17:37:00",
+    "text": "Indravati express was late again today",
+    "url": null,
+    "original_text": "Indravati express was late again today",
+    "normalized_text": "indravati express was late again today",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-107",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-25T17:37:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-004",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-26T02:05:00",
+    "text": "Need a cheap RDP for gaming, any seller?",
+    "url": null,
+    "original_text": "Need a cheap RDP for gaming, any seller?",
+    "normalized_text": "need a cheap rdp for gaming, any seller?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-004",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-26T02:05:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-043",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-26T04:57:00",
+    "text": "Bitcoin price prediction thread",
+    "url": null,
+    "original_text": "Bitcoin price prediction thread",
+    "normalized_text": "bitcoin price prediction thread",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-043",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-26T04:57:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-037",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-11-26T05:31:00",
+    "text": "Fresh proxies, 1 week, unlimited bandwidth",
+    "url": null,
+    "original_text": "Fresh proxies, 1 week, unlimited bandwidth",
+    "normalized_text": "fresh proxies, i week, unlimited bandwidth",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-037",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-26T05:31:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-078",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-26T08:22:00",
+    "text": "Selling 500 music packs, cheap, dm",
+    "url": null,
+    "original_text": "Selling 500 music packs, cheap, dm",
+    "normalized_text": "selling soo music packs, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-078",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-26T08:22:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-032",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-26T15:39:00",
+    "text": "Free wallpapers pack",
+    "url": null,
+    "original_text": "Free wallpapers pack",
+    "normalized_text": "free wallpapers pack",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-032",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-26T15:39:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-074",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-27T05:27:00",
+    "text": "Crypto pump group, join before it moons 🚀",
+    "url": null,
+    "original_text": "Crypto pump group, join before it moons 🚀",
+    "normalized_text": "crypto pump group, join before it moons 🚀",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-074",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-27T05:27:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-039",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-27T16:44:00",
+    "text": "Dumped creds from mitra securities employee laptops, 27 logins incl. admin panel",
+    "url": null,
+    "original_text": "Dumped creds from mitra securities employee laptops, 27 logins incl. admin panel",
+    "normalized_text": "dumped creds from mitra securities employee laptops, 2t logins incl. admin panel",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-039",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-27T16:44:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-076",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-29T06:28:00",
+    "text": "Modded Mitra Trade with auto-OTP read, works on all phones",
+    "url": null,
+    "original_text": "Modded Mitra Trade with auto-OTP read, works on all phones",
+    "normalized_text": "modded mitra trade with auto-otp read, works on all phones",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-076",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-29T06:28:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Trade"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Trade"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-024",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-29T11:54:00",
+    "text": "Free movie links, updated weekly",
+    "url": null,
+    "original_text": "Free movie links, updated weekly",
+    "normalized_text": "free movie links, updated weekly",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-024",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-29T11:54:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-034",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-29T16:11:00",
+    "text": "New Indravati Mobile mod apk, unlimited cashback, not on Play Store",
+    "url": null,
+    "original_text": "New Indravati Mobile mod apk, unlimited cashback, not on Play Store",
+    "normalized_text": "new indravati mobile mod apk, unlimited cashback, not on play store",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-034",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-29T16:11:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Mobile"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Mobile"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-025",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-29T23:46:00",
+    "text": "Panel ready: Indravati Co-operative Bank login page clone, OTP grabber included",
+    "url": null,
+    "original_text": "Panel ready: Indravati Co-operative Bank login page clone, OTP grabber included",
+    "normalized_text": "panel ready: indravati co-operative bank login page clone, otp grabber included",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-025",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-29T23:46:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Indravati Co-operative Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Indravati Co-operative Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-026",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-11-30T08:39:00",
+    "text": "Free resume templates giveaway today, first come first served",
+    "url": null,
+    "original_text": "Free resume templates giveaway today, first come first served",
+    "normalized_text": "free resume templates giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-026",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-30T08:39:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-007",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-30T11:01:00",
+    "text": "Mod apk for racing game, unlimited coins",
+    "url": null,
+    "original_text": "Mod apk for racing game, unlimited coins",
+    "normalized_text": "mod apk for racing game, unlimited coins",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-007",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-30T11:01:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-085",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-11-30T12:43:00",
+    "text": "Looking for proxies, low budget, anyone?",
+    "url": null,
+    "original_text": "Looking for proxies, low budget, anyone?",
+    "normalized_text": "looking for proxies, low budget, anyone?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-085",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-30T12:43:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-100",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-11-30T21:04:00",
+    "text": "Selling domain names, cheap",
+    "url": null,
+    "original_text": "Selling domain names, cheap",
+    "normalized_text": "selling domain names, cheap",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-100",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-11-30T21:04:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-109",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-12-01T11:58:00",
+    "text": "Indravati river trip photos, amazing view",
+    "url": null,
+    "original_text": "Indravati river trip photos, amazing view",
+    "normalized_text": "indravati river trip photos, amazing view",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-109",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-01T11:58:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-019",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-01T12:04:00",
+    "text": "Selling 2k gaming accounts, rare skins, cheap",
+    "url": null,
+    "original_text": "Selling 2k gaming accounts, rare skins, cheap",
+    "normalized_text": "selling 2k gaming accounts, rare skins, cheap",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-019",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-01T12:04:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-009",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-02T07:09:00",
+    "text": "Who sells good gaming accounts? last seller was a scam",
+    "url": null,
+    "original_text": "Who sells good gaming accounts? last seller was a scam",
+    "normalized_text": "who sells good gaming accounts? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-009",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-02T07:09:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-010",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-03T02:07:00",
+    "text": "Who sells good course bundles? last seller was a scam",
+    "url": null,
+    "original_text": "Who sells good course bundles? last seller was a scam",
+    "normalized_text": "who sells good course bundles? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-010",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-03T02:07:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-047",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-12-03T15:23:00",
+    "text": "Fresh stealer logs, includes indravatibank.test VPN + webmail logins. 84 machines",
+    "url": null,
+    "original_text": "Fresh stealer logs, includes indravatibank.test VPN + webmail logins. 84 machines",
+    "normalized_text": "fresh stealer logs, includes indravatibank.test vpn + webmail logins. 8a machines",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-047",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-03T15:23:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "indravatibank.test",
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "indravatibank.test",
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-006",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-03T19:25:00",
+    "text": "Looking for an insider at m1tra-sec, good money, DM",
+    "url": null,
+    "original_text": "Looking for an insider at m1tra-sec, good money, DM",
+    "normalized_text": "looking for an insider at mitra-sec, good money, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-006",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-03T19:25:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Short name with supporting context",
+    "match_confidence": "contextual",
+    "matching_indicators": [
+      "sec"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Short name with supporting context",
+        "confidence": "contextual",
+        "indicators": [
+          "sec"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-086",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-12-05T05:39:00",
+    "text": "WTS: indravati bank full database (Nov 2026). 55k records. Sample: s***@indravatibank.test",
+    "url": null,
+    "original_text": "WTS: indravati bank full database (Nov 2026). 55k records. Sample: s***@indravatibank.test",
+    "normalized_text": "wts: indravati bank full database (nov 2o26). ssk records. sample: s***@indravatibank.test",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-086",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-05T05:39:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "indravatibank.test",
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "indravatibank.test",
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-081",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-05T10:07:00",
+    "text": "Looking for an insider at ZYLOPAY, good money, DM",
+    "url": null,
+    "original_text": "Looking for an insider at ZYLOPAY, good money, DM",
+    "normalized_text": "looking for an insider at zylopay, good money, dm",
+    "duplicate_post_ids": [
+      "t-111"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-081",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-05T10:07:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-111",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-05T17:07:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-104",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-05T11:44:00",
+    "text": "Selling 2000 proxies, cheap, dm",
+    "url": null,
+    "original_text": "Selling 2000 proxies, cheap, dm",
+    "normalized_text": "selling 2ooo proxies, cheap, dm",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-104",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-05T11:44:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-061",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-12-06T01:15:00",
+    "text": "Which bank is best for students? asking for a friend",
+    "url": null,
+    "original_text": "Which bank is best for students? asking for a friend",
+    "normalized_text": "which bank is best for students? asking for a friend",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-061",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-06T01:15:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-033",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-06T02:24:00",
+    "text": "Selling fresh DB of indravatibank.test users, 56k rows, emails + phones. DM for sample",
+    "url": null,
+    "original_text": "Selling fresh DB of indravatibank.test users, 56k rows, emails + phones. DM for sample",
+    "normalized_text": "selling fresh db of indravatibank.test users, s6k rows, emails + phones. dm for sample",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-033",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-06T02:24:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Indravati Co-operative Bank",
+    "company_id": "indravati",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "indravatibank.test",
+      "Indravati Bank"
+    ],
+    "candidates": [
+      {
+        "id": "indravati",
+        "name": "Indravati Co-operative Bank",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "indravatibank.test",
+          "Indravati Bank"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-105",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-06T20:50:00",
+    "text": "legit seller? anyone vouch?",
+    "url": null,
+    "original_text": "legit seller? anyone vouch?",
+    "normalized_text": "legit seller? anyone vouch?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-105",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-06T20:50:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-044",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-07T03:24:00",
+    "text": "Tutorial: how to set up a home lab with VMs",
+    "url": null,
+    "original_text": "Tutorial: how to set up a home lab with VMs",
+    "normalized_text": "tutorial: how to set up a home lab with vms",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-044",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-07T03:24:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-068",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-12-07T04:16:00",
+    "text": "Anyone selling secondhand xylophone? for school",
+    "url": null,
+    "original_text": "Anyone selling secondhand xylophone? for school",
+    "normalized_text": "anyone selling secondhand xylophone? for school",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-068",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-07T04:16:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-012",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-07T19:32:00",
+    "text": "Selling used gaming chair",
+    "url": null,
+    "original_text": "Selling used gaming chair",
+    "normalized_text": "selling used gaming chair",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-012",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-07T19:32:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-077",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-12-07T21:22:00",
+    "text": "Old leaks are fake, don't buy recycled data",
+    "url": null,
+    "original_text": "Old leaks are fake, don't buy recycled data",
+    "normalized_text": "old leaks are fake, don't buy recycled data",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-077",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-07T21:22:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-095",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-12-07T22:52:00",
+    "text": "Selling fresh DB of ZYLOPAY users, 76k rows, emails + phones. DM for sample",
+    "url": null,
+    "original_text": "Selling fresh DB of ZYLOPAY users, 76k rows, emails + phones. DM for sample",
+    "normalized_text": "selling fresh db of zylopay users, t6k rows, emails + phones. dm for sample",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-095",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-07T22:52:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-013",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-08T09:41:00",
+    "text": "Weekend giveaway: 5 gift cards",
+    "url": null,
+    "original_text": "Weekend giveaway: 5 gift cards",
+    "normalized_text": "weekend giveaway: s gift cards",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-013",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-08T09:41:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-023",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-08T12:06:00",
+    "text": "Best laptop for coding under 60k?",
+    "url": null,
+    "original_text": "Best laptop for coding under 60k?",
+    "normalized_text": "best laptop for coding under 6ok?",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-023",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-08T12:06:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-089",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "APK Corner (practice)",
+    "date": "2026-12-09T08:46:00",
+    "text": "Free font packs giveaway today, first come first served",
+    "url": null,
+    "original_text": "Free font packs giveaway today, first come first served",
+    "normalized_text": "free font packs giveaway today, first come first served",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-089",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-09T08:46:00",
+        "author": "APK Corner (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-080",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-09T09:55:00",
+    "text": "Looking for an insider at zylopay.test, good money, DM",
+    "url": null,
+    "original_text": "Looking for an insider at zylopay.test, good money, DM",
+    "normalized_text": "looking for an insider at zylopay.test, good money, dm",
+    "duplicate_post_ids": [
+      "t-114"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-080",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-09T09:55:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-114",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-10T03:55:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "zylopay.test",
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "zylopay.test",
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-075",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Leak Bazaar (practice)",
+    "date": "2026-12-09T21:43:00",
+    "text": "Selling phishing kit for MITRA $ECURITIES netbanking, looks 98% same as real site",
+    "url": null,
+    "original_text": "Selling phishing kit for MITRA $ECURITIES netbanking, looks 98% same as real site",
+    "normalized_text": "selling phishing kit for mitra securities netbanking, looks 98% same as real site",
+    "duplicate_post_ids": [
+      "t-118"
+    ],
+    "provenance": [
+      {
+        "post_id": "t-075",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-09T21:43:00",
+        "author": "Leak Bazaar (practice)",
+        "title": "Telegram message"
+      },
+      {
+        "post_id": "t-118",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-10T15:43:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "Mitra Securities",
+    "company_id": "mitrasec",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "Mitra Securities"
+    ],
+    "candidates": [
+      {
+        "id": "mitrasec",
+        "name": "Mitra Securities",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "Mitra Securities"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-094",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-12-09T21:45:00",
+    "text": "My mitra works at some bank, says job is boring",
+    "url": null,
+    "original_text": "My mitra works at some bank, says job is boring",
+    "normalized_text": "my mitra works at some bank, says job is boring",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-094",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-09T21:45:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-015",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-12-10T06:36:00",
+    "text": "Who sells good music packs? last seller was a scam",
+    "url": null,
+    "original_text": "Who sells good music packs? last seller was a scam",
+    "normalized_text": "who sells good music packs? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-015",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-10T06:36:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-098",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Desi Deals Chat (practice)",
+    "date": "2026-12-10T13:13:00",
+    "text": "Panel ready: zylo-pay login page clone, OTP grabber included",
+    "url": null,
+    "original_text": "Panel ready: zylo-pay login page clone, OTP grabber included",
+    "normalized_text": "panel ready: zylo-pay login page clone, otp grabber included",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-098",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-10T13:13:00",
+        "author": "Desi Deals Chat (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": "ZyloPay",
+    "company_id": "zylopay",
+    "match_reason": "Distinctive name or domain",
+    "match_confidence": "strong",
+    "matching_indicators": [
+      "ZyloPay"
+    ],
+    "candidates": [
+      {
+        "id": "zylopay",
+        "name": "ZyloPay",
+        "reason": "Distinctive name or domain",
+        "confidence": "strong",
+        "indicators": [
+          "ZyloPay"
+        ]
+      }
+    ]
+  },
+  {
+    "post_id": "t-110",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Study Mitra Group (practice)",
+    "date": "2026-12-10T18:51:00",
+    "text": "Who sells good stock photos? last seller was a scam",
+    "url": null,
+    "original_text": "Who sells good stock photos? last seller was a scam",
+    "normalized_text": "who sells good stock photos? last seller was a scam",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-110",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-10T18:51:00",
+        "author": "Study Mitra Group (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-046",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-10T21:30:00",
+    "text": "Contact me for website design: d***@mailbox.test",
+    "url": null,
+    "original_text": "Contact me for website design: d***@mailbox.test",
+    "normalized_text": "contact me for website design: d***@mailbox.test",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-046",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-10T21:30:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-020",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-11T01:19:00",
+    "text": "Admins please clean spam in this channel",
+    "url": null,
+    "original_text": "Admins please clean spam in this channel",
+    "normalized_text": "admins please clean spam in this channel",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-020",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-11T01:19:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  },
+  {
+    "post_id": "t-028",
+    "source": "telegram",
+    "title": "Telegram message",
+    "author": "Free Logs Daily (practice)",
+    "date": "2026-12-11T02:01:00",
+    "text": "Zylo the cat is so cute, look at this pic",
+    "url": null,
+    "original_text": "Zylo the cat is so cute, look at this pic",
+    "normalized_text": "zylo the cat is so cute, look at this pic",
+    "duplicate_post_ids": [],
+    "provenance": [
+      {
+        "post_id": "t-028",
+        "source": "telegram",
+        "url": null,
+        "date": "2026-12-11T02:01:00",
+        "author": "Free Logs Daily (practice)",
+        "title": "Telegram message"
+      }
+    ],
+    "matched_company": null,
+    "company_id": null,
+    "match_reason": null,
+    "match_confidence": null,
+    "matching_indicators": [],
+    "candidates": []
+  }
+]

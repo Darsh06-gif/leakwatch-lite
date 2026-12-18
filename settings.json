@@ -1,0 +1,27 @@
+{
+  "request_interval": 1,
+  "request_timeout": 5,
+  "mitra_context": [
+    "securities",
+    "trade",
+    "demat",
+    "broker",
+    "trading",
+    "account",
+    "staff",
+    "credentials",
+    "sec"
+  ],
+  "severity": {
+    "large_quantity": 10000,
+    "high_types": [
+      "credential leak",
+      "phishing"
+    ],
+    "medium_types": [
+      "fake app",
+      "data sale"
+    ]
+  }
+}
+
